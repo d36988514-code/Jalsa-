@@ -1,0 +1,6 @@
+{
+  "name": "Jalsa Home Cleaning — Precision Home & Commercial Cleaning",
+  "description": "Jalsa Home Cleaning delivers eco-safe home, deep, office, sofa, carpet, kitchen, bathroom, and move-in/move-out cleaning with transparent pricing and instant booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
